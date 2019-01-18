@@ -1,5 +1,5 @@
 Welcome to the TRV_Controller wiki!
 
-More content will be added in due course. :)
+Documentation being actively worked on - watch this space!
 
-9th December 2018
+18th January 2019
