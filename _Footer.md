@@ -1,1 +1,1 @@
-Testing Footer
+TRV Controller Plugin for Indigo 7 - Copyright © 2019 Autolog
