@@ -11,21 +11,21 @@
 ### Improvements
 
 * Modified the CSV retention process to create an entry for the start of the period based on the last entry dropped off. This is done to ensure that there is a data value for a state at the start of the period being graphed.
-
+ 
 ### Bug fixes
-
+ 
 * Minor code enhancements.
-
+ 
 ## Version 1.1.13
-
+ 
 ### Not released
-
+ 
 ## Version 1.1.12
-
+ 
 ### Improvements
-
+ 
 * In the TRV Controller device settings a new option to *Update All CSV  Files*. When this option is checked all the relevant CSV files for the device will be updated when any one of the states being output to the CSV file changes. This can help create a consistent graph.
-
+ 
 * A new Action:*Device Actions* > *TRV Controls* > *Update All CSV Files* - This will force an update of the CSV files for the device with current state values. This can be useful when displaying a graph in a Control Panel as it will make sure the data is up-to-date.
 
 * In the TRV Controller device settings a new option to define *Device Start Heat Setpoint Method* - This can be one of three values:
@@ -34,11 +34,11 @@
     * *Specify Setpoint* - Enable you to enter a specific temperature for the Heat set point in the *Default Device Start Setpoint* field.
     This gives you the flexibility to determine how you want your device to operate when it is restarted (which could be by a plugin reload).
 * In the TRV Controller device settings a new option to specify *Valve Assistance* - If the TRV supports Valve Commands, selecting this option can help expedite the response of the TRV to a setpoint change and also help ameliorate the situation where the TRV sometimes gets into a false state e.g. says it is off when the valve is still open. The plugin default setting is *ON*.
-
+ 
 ## Version 1.1.11
-
+ 
 ### Bug fix
-
+ 
 * CSV Files were being restricted to one entry as the truncating by number of hours wasn't working correctly - now corrected!
 
 ## Version 1.1.10
